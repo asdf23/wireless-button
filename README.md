@@ -12,6 +12,7 @@ A full-stack IoT habit-tracking system built around one idea: physical buttons p
 - [Button matrix demo](assets/videos/button-matrix-demo.mp4) — simulates a button press through the wired matrix and shows the server receiving it
 - [OLED mode update](assets/videos/oled-mode-update.mp4) — shows the device refreshing its mode list from the server
 - [Dashboard demo](assets/videos/dashboard-demo.mp4) — walks through the web dashboard
+- [Website demo](assets/videos/website-demo.mp4) — walks through the website
 
 ---
 
